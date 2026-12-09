@@ -8,7 +8,5 @@ class Solution:
                 low=mid+1
             else:
                 high=mid-1
-        if(low==len(letters)):
-            return letters[0]
-        return letters[low]
+        return letters[low%len(letters)]
                 
