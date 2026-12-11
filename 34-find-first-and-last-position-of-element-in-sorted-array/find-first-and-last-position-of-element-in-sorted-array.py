@@ -1,10 +1,10 @@
 class Solution:
     def searchRange(self, nums: List[int], target: int) -> List[int]:
         n=len(nums)
-        low=0
-        high=n-1
         first=-1
         last=-1
+        low=0
+        high=n-1
         while(low<=high):
             mid=(low+high)//2
             if(nums[mid]==target):
