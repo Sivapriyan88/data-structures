@@ -5,7 +5,4 @@ class Solution:
         for i in h:
             if i.isalnum():
                 ss+=i
-        if ss[::-1]==ss:
-            return True
-        else:
-            return False
+        return ss[::-1]==ss
