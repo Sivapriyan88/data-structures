@@ -1,0 +1,13 @@
+class Solution:
+    def singleNumber(self, nums: list[int]) -> list[int]:
+        seen={}
+        res=[]
+        for i in nums:
+            if i in seen:
+                seen[i]+=1
+            else:
+                seen[i]=1
+        for i in seen:
+            if seen[i]==1:
+                res.append(i)
+        return res
